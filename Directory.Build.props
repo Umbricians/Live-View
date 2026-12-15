@@ -29,7 +29,7 @@
       <PropertyGroup>
         <UmbracoTargetFramework>net10.0</UmbracoTargetFramework>
         <UmbracoVersion>17.8.2</UmbracoVersion>
-        <UmbracoDemoVersion>17.8.2</UmbracoDemoVersion>
+        <UmbracoDemoVersion>17.9.0</UmbracoDemoVersion>
         <UmbracoPackageValidationBaselineVersion>0.8.0</UmbracoPackageValidationBaselineVersion>
       </PropertyGroup>
     </When>
